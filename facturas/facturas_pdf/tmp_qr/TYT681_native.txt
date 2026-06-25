@@ -1,0 +1,67 @@
+                                              JAIDIVER ANDRES LIS LUGO
+                                              NIT: 14295200 - 3
+                                              Régimen: Responsable del impuesto sobre las ventas      IVA
+                                              Persona Natural
+                                              Dirección: CL 2 # 30-30, BOGOTÁ, D.C., Bogotá, Colombia
+                                              Tel. 3204581194
+                                              Email. tintasytoner.tyt@gmail.com
+                                              Autorización factura electrónica de venta No: 18764105689060 válida desde 2026-02-09 hasta 2028-02-09 rango desde
+                                              TYT601 hasta TYT700
+
+
+
+  Nombre/Razón Social: ASOCIACION EDUCATIVA Y CULTURAL AÑOS                                           FACTURA ELECTRONICA DE                  TYT681
+                       MARAVILLOSOS                                                                   VENTA:
+  NIT:                        900221578                                                               MONEDA:                                 COP Peso colombiano
+  Dirección:                  CR 70 # 65a 71, BOGOTÁ, D.C., Bogotá, Colombia                          HORA EMISIÓN:                           12:52:24
+  Teléfono:                   3176697910                                                              FECHA FIRMADO:                          23/04/2026 12:52:26
+  Email:                      facturacionaecam@gmail.com
+                                                                                                              FECHA DE EMISIÓN                     FECHA DE VENCIMIENTO
+  Forma de pago:                 Contado
+                                                                                                           DIA         MES          AÑO            DIA           MES       AÑO
+  Medio de pago:                 Consiganción bancaria
+  Total de Lineas:               2                                                                         23            04         2026           23            04        2026
+
+
+
+                                                                                                                         IMPUESTOS
+   #       CÓDIGO                    DESCRIPCIÓN                    U.M    CANTIDAD         PRECIO U.                                                  DCTO.              TOTAL
+                                                                                                                NOM.    % o VAL       MONTO
+   1       44103-458   RESET DECONTADOR DE PAGINAS                   94       1,00          $75.000,00           IVA     19%         $14.250,00         $0,00          $75.000,00
+                       EPSON L3210 ( CDI PORVENIR )
+   2       44103-459   SERVICIO Y DIAGNOSTICO EPSON                  94       1,00          $51.050,00           IVA      19%         $9.700,00         $0,00          $51.050,00
+                       L3210
+
+
+  Notas:                                                                                                                             Subtotal:                            $126.050,00
+                                                                                                                                     Cargos:                                      $0,00
+  SON: (ciento cincuenta mil pesos cero centavos)
+                                                                                                                                     Descuentos:                                  $0,00
+  CUFE: 7d9682a0caa1bf1314dbfef949724164189de8eb8a1b3e33dbb67d4050b18947b50dcd817cb3f0efb6c759929161e5ef
+                                                                                                                                     IVA:                                  $23.950,00
+                                                                                                                                     Total:                               $150.000,00
+
+
+                  IMPUESTO                                           BASE                                TARIFA / VALOR NOMINAL                                 IMPORTE
+                                                                                     IMPUESTOS
+ 01 IVA                                                                          $126.050,40                                        19,00%                                  $23.950,00
+
+
+
+
+Firma Digital: DMpWU74xgM91fFRXe57ZnU9gJImO3hGa+AbNV5ahuF79YGu6gtap7MD7k2TneCAK
+un4YMY4m1mYj9zKGfC6vgxs1KPSenITL5oFjZPgCi7znCZx+WxA/H03UNCkOleyM
+KUjmDNM/HauKykfOECLtQ7m6VC2WswZvi/VjYzTDIwZcHD8lJPIoEwvNUEiW3kO2
+InTzkOw1AMfHN6WLY08mV77GjMHsfwK7orSrzWD85B4gtS+VzNdzLUyENSNnb/Ws
+aDLVWtj7FyHt8WtQLFExlz/9PXkgnjXw/IukrEnOXA9Xq0+RaCtA/6ezkyAhxtr1
+fl7V4y8qeVEHdaLF3Cm7Fg==
+
+Esta factura es un título valor de acuerdo al art. 774 del C.C. y una vez aceptada declara haber recibido los bienes y servicios a satisfacción.
+Representación Gráfica de la Factura Electrónica de Venta..
+
+
+
+
+                                                            .
+Software: e-Factura Proveedor tecnológico: cadena Nit. 890.930.534-0                       PLATAFORMA: Facturatech Nit. 901.143.311-8
+

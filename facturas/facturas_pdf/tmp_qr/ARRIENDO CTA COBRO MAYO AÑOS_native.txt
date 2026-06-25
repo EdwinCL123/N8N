@@ -1,0 +1,128 @@
+1/6/26, 10:18                             portalempresas.davivienda.com/PortalEmpresarialFront/faces/pagos/imprimirPagoGenerico.jsp
+
+
+
+
+     Bienvenido: Señor(a) SANDRA ELENA LADINO BERMUDEZ                                                                       lunes 1 de junio de 2026
+     NIT 9002215788 - ASOCIACION EDUCATIVA Y CULTURA L ANOS MARAVILLOSOS
+
+      Consulta Proceso de Pago de Proveedores
+
+                                                                   Encabezado del Pago
+                                                         PAGO ARRIENDO ANOS                                                    Pendiente de
+     Nombre del Proceso de Pago                                                        Estado del Pago
+                                                         MAYO                                                                  Respuesta
+
+     Producto Origen de los Fondos                       0550456800331310              Tipo Producto Origen de los Fondos      Cuenta de Ahorros
+
+     No. Proceso de Pago                                 10644191                      Fecha de Creación                       29/05/2026
+
+     Servicio                                            Pago a Proveedores            Tipo de Abono                           Uno a Varios
+
+     Fecha de Pago                                       29/05/2026                    Hora de Pago                            16:27
+
+     Total de Registros                                  1                             Monto Total                                     $ 1.772.640,00
+
+     Registros Ingresados                                1                             Monto Ingresado                                 $ 1.772.640,00
+
+     Valida Inscripción                                  No
+
+     No. Pagos Davivienda                                0                             No. Pagos ACH                           1
+
+     No. Pagos Rechazados Davivienda                     0                             No. Pagos Rechazados ACH                0
+
+     Valor Pagos Davivienda                                                   $ 0,00 Valor Pagos ACH                                   $ 1.772.640,00
+
+     Valor Rechazados Davivienda                                              $ 0,00 Valor Rechazados ACH                                      $ 0,00
+
+     Valor Cobrado Proceso Davivienda                                         $ 0,00 Valor Cobrado Proceso ACH                             $ 4.248,50
+
+     Valor Cobro por Transacción Davivienda                                   $ 0,00 Valor Cobro por Transacción ACH                       $ 4.248,50
+
+     No. Pagos Tarjeta Prepago Maestro                   0                             No. Pagos Daviplata                     0
+
+     No. Pagos Rechazados Tarjeta Prepago Maestro        0                             No. Pagos Rechazados Daviplata          0
+
+     Valor Pagos Tarjeta Prepago Maestro                                      $ 0,00 Valor Pagos Daviplata                                     $ 0,00
+
+     Valor Rechazados Tarjeta Prepago Maestro                                 $ 0,00 Valor Rechazados Daviplata                                $ 0,00
+
+     Valor Cobrado Proceso Tarjeta Prepago Maestro                            $ 0,00 Valor Cobrado Proceso Daviplata                           $ 0,00
+
+     Valor Cobro Por Transacción Exitoso Tarjeta                                       Valor Cobro Por Transacción Exitoso
+                                                                              $ 0,00                                                           $ 0,00
+     Prepago Maestro                                                                   Daviplata
+
+     Valor Reintegro Cobro por Rechazos Tarjeta                                        Valor Reintegro Cobro por Rechazos
+                                                                              $ 0,00                                                           $ 0,00
+     Prepago Maestro                                                                   Daviplata
+
+                                                                                       No. Pagos Rechazados Depósitos
+     No. Pagos Depósitos Electrónicos                    0                                                                     0
+                                                                                       Electrónicos
+
+                                                                                       Valor Rechazados Depósitos
+     Valor Pagos Depósitos Electrónicos                                       $ 0,00                                                           $ 0,00
+                                                                                       Electrónicos
+
+                                                                                       Valor Cobrado Proceso Depósitos
+     Valor Cobro Transacción Depósitos Electrónicos                           $ 0,00                                                           $ 0,00
+                                                                                       Electrónicos
+
+     Valor Aplicado                                                   $ 1.772.640,00
+
+
+                                                   Tipo Producto
+                                                                  No. Producto o                                                            Motivo
+     Nit Destino       Nombre        Referencia      o Servicio                            Banco             Valor            Estado
+                                                                 Servicio Destino                                                          Rechazo
+                                                      Destino
+                                                   Cuenta de                                                      Pendiente de
+     8600067456 CONGREGACION 0                     Ahorros Otros    20025991735        BANCOLOMBIA $ 1.772.640,00 Respuesta
+                                                   Bancos                                                         otros bancos
+
+
+
+                                               © 2026 Davivienda. Todos los derechos reservados.
+                                                              Portal Empresarial
+
+
+
+
+https://portalempresas.davivienda.com/PortalEmpresarialFront/faces/pagos/imprimirPagoGenerico.jsp                                                       1/1
+Bogotá, 1 de Mayo de 2026
+
+
+Señora:
+SANDRA ELENA LADINO BERMUDEZ
+Representante Legal
+ASOCIACIÓN EDUCATIVA Y CULTURAL AÑOS MARAVILLOSOS
+
+
+
+                                     REF. CUENTA DE COBRO
+                                     ARRENDAMIENTO ABRIL 4.1
+
+
+ La CONGREGACIÓN HERMANAS DE LA CARIDAD DOMINICAS DE LA
+ PRESENTACIÓN DE LA SANTÍSIMA VIRGEN, con Nit. 860.006.745-6, por
+ medio del presente escrito me permito poner en su conocimiento el CANON DE
+ ARRENDAMIENTO 4.1 por el valor de $1.772.640, del inmueble ubicado en la
+ Diagonal 73D BIS No. 79ª – 40 Barrio CHARLES DE GAULLE, que del 1 del mes
+ mayo de 2026 hasta el 31 de mayo de 2026.
+
+ Agradezco la atención prestada,
+
+
+
+
+Atentamente
+
+
+
+Hermana PASTORA MARIN VASQUEZ
+Representante Legal
+Superiora Provincial
+CONGREGACION HERMANAS DE LA CARIDAD DOMINICAS DE LA
+PRESENTACIÓN DE LA SANTÍSIMA VIRGEN – PROVINCIA DE BOGOTÁ
+

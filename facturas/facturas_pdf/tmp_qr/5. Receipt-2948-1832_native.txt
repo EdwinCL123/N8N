@@ -1,0 +1,41 @@
+Receipt
+Invoice number H4NQCH0O-0013
+Receipt number 2948-1832
+Date paid      May 10, 2026
+
+
+Hedra Inc.                        Bill to
+2261 Market Street                The digital Thinker
+STE 5341                          Colombia
+San Francisco, California 94114   admin@the-digital-thinker.com
+United States
+support@hedra.com
+US EIN 93-1492645
+
+
+
+$15.00 paid on May 10, 2026
+
+Description                                                                Qty   Unit price          Amount
+
+Basic Web Monthly                                                            1    $15.00            $15.00
+May 10–Jun 10, 2026
+
+
+                                              Subtotal                                              $15.00
+                                              Total                                                 $15.00
+                                              Amount paid                                           $15.00
+
+
+
+Payment history
+
+Payment method                                   Date             Amount paid                 Receipt number
+
+Link                                            May 10, 2026      $15.00                        2948-1832
+
+
+
+
+                                                                                                  Page 1 of 1
+

@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?><AttachedDocument xmlns="urn:oasis:names:specification:ubl:schema:xsd:AttachedDocument-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ext:UBLExtensions><ext:UBLExtension><ext:ExtensionContent><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-a9b3e501-603f-4deb-89b7-3f05b72562b5"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-5c781824-d162-4325-b8c7-69fa13bf07e4" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>zKjuPWXeyGTLQHspE4OK8c68YBoGmUAY6JoVQcLzUKo=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#Signature-a9b3e501-603f-4deb-89b7-3f05b72562b5-KeyInfo"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>1Q3XG0JpbcZ1vYELRigOM9lMkiYUK5JWlU4Pzq0hOQs=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-Signature-a9b3e501-603f-4deb-89b7-3f05b72562b5-signedprops"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>s5uFnxtNlh+lceXFANt2UK49DG9Yn03EXCDW+Ar2XNc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-a9b3e501-603f-4deb-89b7-3f05b72562b5">W+esVnR3pxEx6y6hBkVZkEopgDGC3WVfgncKCjs1ODkp2bSaj1JlFIf8ItF1Ay4zOvaCHt76pbCP3ximJt5XJbv2GMPZKjw/b94QD/fow+lQuUFgKxnXSCBvp7MtNvYD1PU9jNa7NTfTjvanw+Qv6dRDfuXiB72H30CVE9EQI7joWQ4bGwdU5KXoEWdc864CWEO4Duy2BOg+0Iq4YoGsTAr/Q76f1EeKvtJ38qPMVFWti4QVWIZA1Omh5jTaWv8Bz8nOPL3Gtd/DMz10MIVET3BA+LmB+tOc9VVpl8N4fQ7ETNCSzOP1y4DEj1KWv2S4zv3O69UGc0djco3m0Filag==</ds:SignatureValue><ds:KeyInfo Id="Signature-a9b3e501-603f-4deb-89b7-3f05b72562b5-KeyInfo"><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>maIyWgYALOR2OuHyMmT8M66z0yLXm2+2TfIoMrTd973ZpJBM+8nvdRIEjIf23T3mvyyeXLHSL/PN6JMdBrHB/5ivPomk8bB8IfWTkY8iYmFz8KACLZZqfBCU8uwiRVyNaGW79M2oGCYrSPdMXnu41/4f8NMgZKo7YZIL89rZEgvTx+RCTg+aIyYoimL5D16XSdB+GN0s5bAx8p9GiGbYejDa+8Or4SLsWrLy/6zoj+kiv4e4a/Q6rUjnD42G/T5C32KRLzdLQSeCkrX+faD2MWZLQRJzjjAYdV2rtq+jRSH5qyHID4ghUHI6Ir/r9UUvL+sEnOIF7EHuJVEQnia1fQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-00b1aa75-8c1d-49d3-b031-e3a7fcf5a450"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-c64a65be-4e9e-493e-9373-27caa5189681" Target="#Signature-a9b3e501-603f-4deb-89b7-3f05b72562b5"><xades:SignedProperties Id="xmldsig-Signature-a9b3e501-603f-4deb-89b7-3f05b72562b5-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2026-02-25T19:56:57+00:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>4arDObhFCF/ygpvXxGMP23cqTnkmtuD9PMsnXoL821o=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=OlimpiaIT ECD Sub, O=OlimpiaIT, OU=OlimpiaIT ECD, E=servicioalcliente@olimpiait.com, C=CO, S=Bogotá D.C., L=Bogotá D.C., STREET=See current address at https://micertificado.olimpiait.com, OID.2.5.4.45=900032774-4, SERIALNUMBER=900032774-4</ds:X509IssuerName><ds:X509SerialNumber>349287671504382367706654646593400881</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>third party</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-5c781824-d162-4325-b8c7-69fa13bf07e4"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent></ext:UBLExtension></ext:UBLExtensions><cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID><cbc:CustomizationID>10</cbc:CustomizationID><cbc:ProfileID>DIAN 2.1: Factura Electrónica de Venta</cbc:ProfileID><cbc:ProfileExecutionID>1</cbc:ProfileExecutionID><cbc:ID>0</cbc:ID><cbc:IssueDate>2026-02-26</cbc:IssueDate><cbc:IssueTime>00:56:56-05:00</cbc:IssueTime><cbc:DocumentType>Contenedor de Factura Electrónica</cbc:DocumentType><cbc:ParentDocumentID>050A40925</cbc:ParentDocumentID><cac:SenderParty><cac:PartyTaxScheme><cbc:RegistrationName>ADIDAS COLOMBIA LTDA</cbc:RegistrationName><cbc:CompanyID schemeAgencyID="195" schemeID="2" schemeName="31">805011074</cbc:CompanyID><cbc:TaxLevelCode listName="">O-13;O-23</cbc:TaxLevelCode><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme></cac:SenderParty><cac:ReceiverParty><cac:PartyTaxScheme><cbc:RegistrationName>ASSENT SOCIUM </cbc:RegistrationName><cbc:CompanyID schemeAgencyID="195" schemeID="1" schemeName="31">901788870</cbc:CompanyID><cbc:TaxLevelCode listName="">O-48</cbc:TaxLevelCode><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme></cac:ReceiverParty><cac:Attachment><cac:ExternalReference><cbc:MimeCode>text/xml</cbc:MimeCode><cbc:EncodingCode>UTF-8</cbc:EncodingCode><cbc:Description><![CDATA[<?xml version="1.0" encoding="utf-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:fn="http://www.w3.org/2005/xpath-functions" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <ext:UBLExtensions>
+      <ext:UBLExtension>
+         <ext:ExtensionContent>
+            <sts:DianExtensions>
+               <sts:InvoiceControl>
+                  <sts:InvoiceAuthorization>18764093079179</sts:InvoiceAuthorization>
+                  <sts:AuthorizationPeriod>
+                     <cbc:StartDate>2025-05-12</cbc:StartDate>
+                     <cbc:EndDate>2026-11-12</cbc:EndDate>
+                  </sts:AuthorizationPeriod>
+                  <sts:AuthorizedInvoices>
+                     <sts:Prefix>050A</sts:Prefix>
+                     <sts:From>25368</sts:From>
+                     <sts:To>100000</sts:To>
+                  </sts:AuthorizedInvoices>
+               </sts:InvoiceControl>
+               <sts:InvoiceSource>
+                  <cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+               </sts:InvoiceSource>
+               <sts:SoftwareProvider>
+                  <sts:ProviderID schemeID="9" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">900508908</sts:ProviderID>
+                  <sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">56f2ae4e-9812-4fad-9255-08fcfcd5ccb0</sts:SoftwareID>
+               </sts:SoftwareProvider>
+               <sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">de3c4ff6a932e3bb23adcbbfbb5eeef729bc9832d39fe17ee38e3c74e9ed5837fe91ade63a91ca073c80c759064a185a</sts:SoftwareSecurityCode>
+               <sts:AuthorizationProvider>
+                  <sts:AuthorizationProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:AuthorizationProviderID>
+               </sts:AuthorizationProvider>
+               <sts:QRCode>https://catalogo-vpfe.dian.gov.co/document/searchqr?documentkey=4876b28bcc73bc0d1d09ee67f4823c6602c6113a60ee94f74f1902d42cf4a6938692c3f9a74ff581098fec2ffe20eca5</sts:QRCode>
+            </sts:DianExtensions>
+         </ext:ExtensionContent>
+      </ext:UBLExtension>
+   <ext:UBLExtension><ext:ExtensionContent><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-7d177465-c74f-486b-a279-4201cde10951"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-7d177465-c74f-486b-a279-4201cde10951" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>TDIK219RKdJi4URPoESIms2Q6adwMBlsDUfY9S53k+Y=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-7d177465-c74f-486b-a279-4201cde10951"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>lFhUTMLN1zzz1xLWzWLWD11IgenhtdUAMDmnNnWMd/4=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-7d177465-c74f-486b-a279-4201cde10951"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>19QP1xbLvR8+DT+T5kSdiwTpszri9v6UIUqDmAKBkrI=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-7d177465-c74f-486b-a279-4201cde10951">R1AgqyolPDxkLeBKYkWXt9hWcslgRgrPnL5XyYp4dVU77B7EleQije3Hu7hvNL4sbRJ0HxtOqf4GGAyFlI4LWHAc4QBCkA+L0fub0DuNaH+uAjxrL/VXWG0oPFQT+CpDcu/PfAkiIkp9NYb/WxUnrSi2d9Qmz/8Iqo0vN73gNi1UJG9oPbcbQy1kQWi0EDZ/xJ3f2+sUyqfbkHUWqZE1UW3KyjeTSq82nmbizofQoVZ7zMrKmMr462Y3qVAJiDGmp11IO/KvbgzQ54bTFddJ28FKnfgklRWx035FS4LrA33Be+hpEwn50A5LbwY+j/BVtQQ2QJiha5Do8ND9dfUkIQ==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-7d177465-c74f-486b-a279-4201cde10951"><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" Target="#Signature-7d177465-c74f-486b-a279-4201cde10951"><xades:SignedProperties Id="SignedProperties-Signature-7d177465-c74f-486b-a279-4201cde10951"><xades:SignedSignatureProperties><xades:SigningTime>2026-02-25T19:40:51.152Z</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>4arDObhFCF/ygpvXxGMP23cqTnkmtuD9PMsnXoL821o=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=OlimpiaIT ECD Sub, O=OlimpiaIT, OU=OlimpiaIT ECD, E=servicioalcliente@olimpiait.com, C=CO, ST=Bogotá D.C., L=Bogotá D.C., STREET=See current address at https://micertificado.olimpiait.com, 2.5.4.45=#0C0B3930303033323737342D34, 2.5.4.5=#0C0B3930303033323737342D34</ds:X509IssuerName><ds:X509SerialNumber>349287671504382367706654646593400881</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>supplier</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="Reference-7d177465-c74f-486b-a279-4201cde10951"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent></ext:UBLExtension></ext:UBLExtensions>
+   <cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+   <cbc:CustomizationID>10</cbc:CustomizationID>
+   <cbc:ProfileID>DIAN 2.1: Factura Electrónica de Venta</cbc:ProfileID>
+   <cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+   <cbc:ID>050A40925</cbc:ID>
+   <cbc:UUID schemeID="1" schemeName="CUFE-SHA384">4876b28bcc73bc0d1d09ee67f4823c6602c6113a60ee94f74f1902d42cf4a6938692c3f9a74ff581098fec2ffe20eca5</cbc:UUID>
+   <cbc:IssueDate>2026-02-25</cbc:IssueDate>
+   <cbc:IssueTime>19:40:50-05:00</cbc:IssueTime>
+   <cbc:InvoiceTypeCode>01</cbc:InvoiceTypeCode>
+   <cbc:DocumentCurrencyCode listID="ISO 4217 Alpha" listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe">COP</cbc:DocumentCurrencyCode>
+   <cbc:LineCountNumeric>2</cbc:LineCountNumeric>
+   <cac:AccountingSupplierParty>
+      <cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+      <cac:Party>
+         <cac:PartyName>
+            <cbc:Name>ADIDAS COLOMBIA LTDA</cbc:Name>
+         </cac:PartyName>
+         <cac:PhysicalLocation>
+            <cac:Address>
+               <cbc:ID>11001</cbc:ID>
+               <cbc:CityName>BOGOTÁ, D.C.</cbc:CityName>
+               <cbc:PostalZone />
+               <cbc:CountrySubentity>Bogotá</cbc:CountrySubentity>
+               <cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+               <cac:AddressLine>
+                  <cbc:Line>Av 19 No. 28-80 Bog Mall Plaza Lc B-54/56/58/60</cbc:Line>
+               </cac:AddressLine>
+               <cac:Country>
+                  <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+                  <cbc:Name languageID="es">Colombia</cbc:Name>
+               </cac:Country>
+            </cac:Address>
+         </cac:PhysicalLocation>
+         <cac:PartyTaxScheme>
+            <cbc:RegistrationName>ADIDAS COLOMBIA LTDA</cbc:RegistrationName>
+            <cbc:CompanyID schemeID="2" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">805011074</cbc:CompanyID>
+            <cbc:TaxLevelCode>O-13;O-23</cbc:TaxLevelCode>
+            <cac:RegistrationAddress>
+               <cbc:ID>11001</cbc:ID>
+               <cbc:CityName>BOGOTÁ, D.C.</cbc:CityName>
+               <cbc:PostalZone />
+               <cbc:CountrySubentity>Bogotá</cbc:CountrySubentity>
+               <cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+               <cac:AddressLine>
+                  <cbc:Line>Avenida Calle 100 No 19 - 54</cbc:Line>
+               </cac:AddressLine>
+               <cac:Country>
+                  <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+                  <cbc:Name languageID="es">Colombia</cbc:Name>
+               </cac:Country>
+            </cac:RegistrationAddress>
+            <cac:TaxScheme>
+               <cbc:ID>01</cbc:ID>
+               <cbc:Name>IVA</cbc:Name>
+            </cac:TaxScheme>
+         </cac:PartyTaxScheme>
+         <cac:PartyLegalEntity>
+            <cbc:RegistrationName>ADIDAS COLOMBIA LTDA</cbc:RegistrationName>
+            <cbc:CompanyID schemeID="2" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">805011074</cbc:CompanyID>
+            <cac:CorporateRegistrationScheme>
+               <cbc:ID>050A</cbc:ID>
+            </cac:CorporateRegistrationScheme>
+         </cac:PartyLegalEntity>
+         <cac:Contact>
+            <cbc:ElectronicMail>mallplazabogota@adidas.com</cbc:ElectronicMail>
+         </cac:Contact>
+      </cac:Party>
+   </cac:AccountingSupplierParty>
+   <cac:AccountingCustomerParty>
+      <cbc:SupplierAssignedAccountID />
+      <cbc:AdditionalAccountID>1</cbc:AdditionalAccountID>
+      <cac:Party>
+         <cac:PartyName>
+            <cbc:Name>ASSENT SOCIUM </cbc:Name>
+         </cac:PartyName>
+         <cac:PhysicalLocation>
+            <cac:Address>
+               <cbc:ID>11001</cbc:ID>
+               <cbc:CityName>BOGOTÁ, D.C.</cbc:CityName>
+               <cbc:PostalZone />
+               <cbc:CountrySubentity>Bogotá</cbc:CountrySubentity>
+               <cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+               <cac:AddressLine>
+                  <cbc:Line>Avenida Calle 100 No 19 - 54</cbc:Line>
+               </cac:AddressLine>
+               <cac:Country>
+                  <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+                  <cbc:Name languageID="es">Colombia</cbc:Name>
+               </cac:Country>
+            </cac:Address>
+         </cac:PhysicalLocation>
+         <cac:PartyTaxScheme>
+            <cbc:RegistrationName>ASSENT SOCIUM </cbc:RegistrationName>
+            <cbc:CompanyID schemeID="1" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">901788870</cbc:CompanyID>
+            <cbc:TaxLevelCode>O-48</cbc:TaxLevelCode>
+            <cac:RegistrationAddress>
+               <cbc:ID>11001</cbc:ID>
+               <cbc:CityName>BOGOTÁ, D.C.</cbc:CityName>
+               <cbc:CountrySubentity>Bogotá</cbc:CountrySubentity>
+               <cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+               <cac:AddressLine>
+                  <cbc:Line>CALLE23A 36 A 09</cbc:Line>
+               </cac:AddressLine>
+               <cac:Country>
+                  <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+                  <cbc:Name languageID="es">Colombia</cbc:Name>
+               </cac:Country>
+            </cac:RegistrationAddress>
+            <cac:TaxScheme>
+               <cbc:ID>01</cbc:ID>
+               <cbc:Name>IVA</cbc:Name>
+            </cac:TaxScheme>
+         </cac:PartyTaxScheme>
+         <cac:PartyLegalEntity>
+            <cbc:RegistrationName>ASSENT SOCIUM </cbc:RegistrationName>
+            <cbc:CompanyID schemeID="1" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">901788870</cbc:CompanyID>
+         </cac:PartyLegalEntity>
+         <cac:Contact>
+            <cbc:ElectronicMail>ASSENT.SOCIUM.SAS@GMAIL.COM</cbc:ElectronicMail>
+         </cac:Contact>
+      </cac:Party>
+   </cac:AccountingCustomerParty>
+   <cac:Delivery>
+      <cbc:ActualDeliveryDate>2026-02-25</cbc:ActualDeliveryDate>
+      <cac:DeliveryAddress>
+         <cbc:ID>11001</cbc:ID>
+         <cbc:CityName>BOGOTÁ, D.C.</cbc:CityName>
+         <cbc:PostalZone />
+         <cbc:CountrySubentity>Bogotá</cbc:CountrySubentity>
+         <cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+         <cac:AddressLine>
+            <cbc:Line>Avenida Calle 100 No 19 - 54</cbc:Line>
+         </cac:AddressLine>
+         <cac:Country>
+            <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+            <cbc:Name languageID="es">Colombia</cbc:Name>
+         </cac:Country>
+      </cac:DeliveryAddress>
+   </cac:Delivery>
+   <cac:PaymentMeans>
+      <cbc:ID>1</cbc:ID>
+      <cbc:PaymentMeansCode>48</cbc:PaymentMeansCode>
+   </cac:PaymentMeans>
+   <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="COP">48845.96</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+         <cbc:TaxableAmount currencyID="COP">257084.04</cbc:TaxableAmount>
+         <cbc:TaxAmount currencyID="COP">48845.96</cbc:TaxAmount>
+         <cac:TaxCategory>
+            <cbc:Percent>19.00</cbc:Percent>
+            <cac:TaxScheme>
+               <cbc:ID>01</cbc:ID>
+               <cbc:Name>IVA</cbc:Name>
+            </cac:TaxScheme>
+         </cac:TaxCategory>
+      </cac:TaxSubtotal>
+   </cac:TaxTotal>
+   <cac:LegalMonetaryTotal>
+      <cbc:LineExtensionAmount currencyID="COP">257084.04</cbc:LineExtensionAmount>
+      <cbc:TaxExclusiveAmount currencyID="COP">257084.04</cbc:TaxExclusiveAmount>
+      <cbc:TaxInclusiveAmount currencyID="COP">305930.00</cbc:TaxInclusiveAmount>
+      <cbc:PayableAmount currencyID="COP">305930.00</cbc:PayableAmount>
+   </cac:LegalMonetaryTotal>
+   <cac:InvoiceLine>
+      <cbc:ID>1</cbc:ID>
+      <cbc:InvoicedQuantity unitCode="NPR">1.000000</cbc:InvoicedQuantity>
+      <cbc:LineExtensionAmount currencyID="COP">210042.02</cbc:LineExtensionAmount>
+      <cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+      <cac:AllowanceCharge>
+         <cbc:ID>1</cbc:ID>
+         <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+         <cbc:AllowanceChargeReason>DESCUENTO BLACK FRIDAY</cbc:AllowanceChargeReason>
+         <cbc:MultiplierFactorNumeric>0.00</cbc:MultiplierFactorNumeric>
+         <cbc:Amount currencyID="COP">0.00</cbc:Amount>
+         <cbc:BaseAmount currencyID="COP">210042.02</cbc:BaseAmount>
+      </cac:AllowanceCharge>
+      <cac:TaxTotal>
+         <cbc:TaxAmount currencyID="COP">39907.98</cbc:TaxAmount>
+         <cac:TaxSubtotal>
+            <cbc:TaxableAmount currencyID="COP">210042.02</cbc:TaxableAmount>
+            <cbc:TaxAmount currencyID="COP">39907.98</cbc:TaxAmount>
+            <cac:TaxCategory>
+               <cbc:Percent>19.00</cbc:Percent>
+               <cac:TaxScheme>
+                  <cbc:ID>01</cbc:ID>
+                  <cbc:Name>IVA</cbc:Name>
+               </cac:TaxScheme>
+            </cac:TaxCategory>
+         </cac:TaxSubtotal>
+      </cac:TaxTotal>
+      <cac:Item>
+         <cbc:Description>CLOUDFOAM FLEX - LACES</cbc:Description>
+         <cac:StandardItemIdentification>
+            <cbc:ID schemeID="999" schemeName="EAN13" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">KK3494</cbc:ID>
+         </cac:StandardItemIdentification>
+         <cac:AdditionalItemIdentification>
+            <cbc:ID schemeID="999" schemeName="EAN13">KK3494</cbc:ID>
+         </cac:AdditionalItemIdentification>
+      </cac:Item>
+      <cac:Price>
+         <cbc:PriceAmount currencyID="COP">210042.02</cbc:PriceAmount>
+         <cbc:BaseQuantity unitCode="NPR">1.000000</cbc:BaseQuantity>
+      </cac:Price>
+   </cac:InvoiceLine>
+   <cac:InvoiceLine>
+      <cbc:ID>2</cbc:ID>
+      <cbc:InvoicedQuantity unitCode="NIU">1.000000</cbc:InvoicedQuantity>
+      <cbc:LineExtensionAmount currencyID="COP">47042.02</cbc:LineExtensionAmount>
+      <cbc:FreeOfChargeIndicator>false</cbc:FreeOfChargeIndicator>
+      <cac:AllowanceCharge>
+         <cbc:ID>1</cbc:ID>
+         <cbc:ChargeIndicator>false</cbc:ChargeIndicator>
+         <cbc:AllowanceChargeReason>DESCUENTO BLACK FRIDAY</cbc:AllowanceChargeReason>
+         <cbc:MultiplierFactorNumeric>0.00</cbc:MultiplierFactorNumeric>
+         <cbc:Amount currencyID="COP">0.00</cbc:Amount>
+         <cbc:BaseAmount currencyID="COP">47042.02</cbc:BaseAmount>
+      </cac:AllowanceCharge>
+      <cac:TaxTotal>
+         <cbc:TaxAmount currencyID="COP">8937.98</cbc:TaxAmount>
+         <cac:TaxSubtotal>
+            <cbc:TaxableAmount currencyID="COP">47042.02</cbc:TaxableAmount>
+            <cbc:TaxAmount currencyID="COP">8937.98</cbc:TaxAmount>
+            <cac:TaxCategory>
+               <cbc:Percent>19.00</cbc:Percent>
+               <cac:TaxScheme>
+                  <cbc:ID>01</cbc:ID>
+                  <cbc:Name>IVA</cbc:Name>
+               </cac:TaxScheme>
+            </cac:TaxCategory>
+         </cac:TaxSubtotal>
+      </cac:TaxTotal>
+      <cac:Item>
+         <cbc:Description>PREDATOR TRN</cbc:Description>
+         <cac:StandardItemIdentification>
+            <cbc:ID schemeID="999" schemeName="EAN13" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">IP1655</cbc:ID>
+         </cac:StandardItemIdentification>
+         <cac:AdditionalItemIdentification>
+            <cbc:ID schemeID="999" schemeName="EAN13">IP1655</cbc:ID>
+         </cac:AdditionalItemIdentification>
+      </cac:Item>
+      <cac:Price>
+         <cbc:PriceAmount currencyID="COP">47042.02</cbc:PriceAmount>
+         <cbc:BaseQuantity unitCode="NIU">1.000000</cbc:BaseQuantity>
+      </cac:Price>
+   </cac:InvoiceLine>
+   
+</Invoice>
+]]></cbc:Description></cac:ExternalReference></cac:Attachment><cac:ParentDocumentLineReference><cbc:LineID>1</cbc:LineID><cac:DocumentReference><cbc:ID>050A40925</cbc:ID><cbc:UUID schemeName="CUFE-SHA384">4876b28bcc73bc0d1d09ee67f4823c6602c6113a60ee94f74f1902d42cf4a6938692c3f9a74ff581098fec2ffe20eca5</cbc:UUID><cbc:IssueDate>2026-02-25</cbc:IssueDate><cbc:DocumentType>ApplicationResponse</cbc:DocumentType><cac:Attachment><cac:ExternalReference><cbc:MimeCode>text/xml</cbc:MimeCode><cbc:EncodingCode>UTF-8</cbc:EncodingCode><cbc:Description><![CDATA[<?xml version="1.0" encoding="utf-8" standalone="no"?><ApplicationResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+  <ext:UBLExtensions>
+    <ext:UBLExtension>
+      <ext:ExtensionContent>
+        <sts:DianExtensions>
+          <sts:InvoiceSource>
+            <cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+          </sts:InvoiceSource>
+          <sts:SoftwareProvider>
+            <sts:ProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:ProviderID>
+            <sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">...</sts:SoftwareID>
+          </sts:SoftwareProvider>
+          <sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">...</sts:SoftwareSecurityCode>
+          <sts:AuthorizationProvider>
+            <sts:AuthorizationProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:AuthorizationProviderID>
+          </sts:AuthorizationProvider>
+        </sts:DianExtensions>
+      </ext:ExtensionContent>
+    </ext:UBLExtension>
+    <ext:UBLExtension>
+      <ext:ExtensionContent><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-7b4d1769-bfb0-4c8b-8628-4bae84e508ae"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-3cf2d418-616f-47df-b61b-3ed0529b8741" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>MPDECQ5EPGtkURHmlsq+MQ6ooMvWqnCbXWorLzDdZ+0=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#Signature-7b4d1769-bfb0-4c8b-8628-4bae84e508ae-KeyInfo"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>1YsGvzKzI/DYa0Hjyc9HEuMZ/LSl5dmbIkjTQZWJm0U=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-Signature-7b4d1769-bfb0-4c8b-8628-4bae84e508ae-signedprops"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>GXlODxRZ07+sKeDRW9B+5unT4gq/T67d2LP97ujKRgg=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-7b4d1769-bfb0-4c8b-8628-4bae84e508ae">Z7eN7QVLhvssUNdfIWwvxm7dAYmHUpKE90XwB8W/2lZ6YzqDB/mO14aYLnhxVERQD00H6alvxnOhyJ1ERxT+OonD0l5GcLvJWk6l952SsUFT6dQyWRJhXgXFud+cKWP7U9VHkG3QZCvaO9xi5/FBWk+vLJy4+OOgtqLxXQPEizEZBwjBnS7y8eEeK6L1modNEZjxLDbKrVb7rB8OPuaPNRD4Q0+TTCk3cepcu23Irwb1xwE8r77C1m52tkRkiBBio150Ai0J/Fj7DpHSgRbD/jMZL6MnF0a1NOIjAiT4xwI9SOj/03OTezaEALGBsIkzHzn1Ecmd9x5W1whNJv2wqg==</ds:SignatureValue><ds:KeyInfo Id="Signature-7b4d1769-bfb0-4c8b-8628-4bae84e508ae-KeyInfo"><ds:X509Data><ds:X509Certificate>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</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>mHDB0j0kiTFPi1kD6jcJ/Ypwcl4m3Qg0i+s1IB9atBk89Dj0o0QHMhTNqBpVLIjp+5Szvs6glnVDAXQzeajaLKgyb1KnAaz7DvF6coN4i1VvBRSFnoI2cs8BgOdxcU/aOLQTrDUgML405AXIMLuTIqSStq5OVD/BvPZU/5sD1co4s5evZShNRv0xVLkKpR7+ACqpdbfvrIVdq8ljY7Do/OmWDSz2duJ3JXeXrSMpPJ2ITI/acOGsjs+MV5Po0p71OsQCB/b4Mpkt7d5CX8XKeyZywRkk/93hWDcBaGkn0X8dqrgYJTBdfsBHXjC+ZjOmD5w+sRzsq+6eRVAKNcpBJQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-0ead35ed-5ea8-4484-84cc-9669a23f662e"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-5d97e811-4b14-4dbb-b719-4d726a79eb7e" Target="#Signature-7b4d1769-bfb0-4c8b-8628-4bae84e508ae"><xades:SignedProperties Id="xmldsig-Signature-7b4d1769-bfb0-4c8b-8628-4bae84e508ae-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2026-02-25T19:40:51+00:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>/Kv9kFH+mV9JU3HrYscYDkvN9Ovhdd47L3sm5RsgcUk=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=OlimpiaIT ECD Sub, O=OlimpiaIT, OU=OlimpiaIT ECD, E=servicioalcliente@olimpiait.com, C=CO, S=Bogotá D.C., L=Bogotá D.C., STREET=See current address at https://micertificado.olimpiait.com, OID.2.5.4.45=900032774-4, SERIALNUMBER=900032774-4</ds:X509IssuerName><ds:X509SerialNumber>89407279672106850539243115121212403761</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>supplier</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-3cf2d418-616f-47df-b61b-3ed0529b8741"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent>
+    </ext:UBLExtension>
+  </ext:UBLExtensions>
+  <cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>1</cbc:CustomizationID>
+  <cbc:ProfileID>DIAN 2.1</cbc:ProfileID>
+  <cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+  <cbc:ID>78933569</cbc:ID>
+  <cbc:UUID schemeName="CUDE-SHA384">44ca93348be31bb96244e6ee8690808b4b301e0863b23699ad2d367d330d7c10ddb1c963452b65b5c129427080dfd940</cbc:UUID>
+  <cbc:IssueDate>2026-02-25</cbc:IssueDate>
+  <cbc:IssueTime>19:40:51-05:00</cbc:IssueTime>
+  <cac:SenderParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>Unidad Especial Dirección de Impuestos y Aduanas Nacionales</cbc:RegistrationName>
+      <cbc:CompanyID schemeID="4" schemeName="31">800197268</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:SenderParty>
+  <cac:ReceiverParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>ADIDAS COLOMBIA LTDA</cbc:RegistrationName>
+      <cbc:CompanyID schemeID="2" schemeName="31">805011074</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:ReceiverParty>
+  <cac:DocumentResponse>
+    <cac:Response>
+      <cbc:ResponseCode>02</cbc:ResponseCode>
+      <cbc:Description>Documento validado por la DIAN</cbc:Description>
+    </cac:Response>
+    <cac:DocumentReference>
+      <cbc:ID>050A40925</cbc:ID>
+      <cbc:UUID schemeName="CUFE-SHA384">4876b28bcc73bc0d1d09ee67f4823c6602c6113a60ee94f74f1902d42cf4a6938692c3f9a74ff581098fec2ffe20eca5</cbc:UUID>
+    </cac:DocumentReference>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>1</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>0000</cbc:ResponseCode>
+        <cbc:Description>0</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>2</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAJ74</cbc:ResponseCode>
+        <cbc:Description>Estructura código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>3</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAK57</cbc:ResponseCode>
+        <cbc:Description>Estructura de código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>4</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAJ73</cbc:ResponseCode>
+        <cbc:Description>Estructura código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>5</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAK26</cbc:ResponseCode>
+        <cbc:Description>Responsabilidad informada para receptor no válido según lista</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>6</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>RUT01</cbc:ResponseCode>
+        <cbc:Description>La validación del estado del RUT próximamente estará disponible.</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>7</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>RUT01</cbc:ResponseCode>
+        <cbc:Description>La validación del estado del RUT próximamente estará disponible.</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+  </cac:DocumentResponse>
+</ApplicationResponse>]]></cbc:Description></cac:ExternalReference></cac:Attachment><cac:ResultOfVerification><cbc:ValidatorID>Unidad Especial Dirección de Impuestos y Aduanas Nacionales</cbc:ValidatorID><cbc:ValidationResultCode>02</cbc:ValidationResultCode><cbc:ValidationDate>2026-02-25</cbc:ValidationDate><cbc:ValidationTime>19:40:51-05:00</cbc:ValidationTime></cac:ResultOfVerification></cac:DocumentReference></cac:ParentDocumentLineReference></AttachedDocument>

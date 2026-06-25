@@ -1,0 +1,132 @@
+1/6/26, 11:56                             portalempresas.davivienda.com/PortalEmpresarialFront/faces/pagos/imprimirPagoGenerico.jsp
+
+
+
+
+     Bienvenido: Señor(a) SANDRA ELENA LADINO BERMUDEZ                                                                   lunes 1 de junio de 2026
+     NIT 9002215788 - ASOCIACION EDUCATIVA Y CULTURA L ANOS MARAVILLOSOS
+
+      Consulta Proceso de Pago de Proveedores
+
+                                                                Encabezado del Pago
+                                                       PAGO MANTENIMIENTO SEMILLAS
+     Nombre del Proceso de Pago                                                    Estado del Pago                                 Pagado
+                                                       MAYO
+
+                                                                                                                                   Cuenta de
+     Producto Origen de los Fondos                     0550456800331344                     Tipo Producto Origen de los Fondos
+                                                                                                                                   Ahorros
+
+     No. Proceso de Pago                               10558660                             Fecha de Creación                      07/05/2026
+
+     Servicio                                          Pago a Proveedores                   Tipo de Abono                          Uno a Varios
+
+     Fecha de Pago                                     07/05/2026                           Hora de Pago                           15:07
+
+     Total de Registros                                1                                    Monto Total                                $ 802.123,00
+
+     Registros Ingresados                              1                                    Monto Ingresado                            $ 802.123,00
+
+     Valida Inscripción                                No
+
+     No. Pagos Davivienda                              1                                    No. Pagos ACH                          0
+
+     No. Pagos Rechazados Davivienda                   0                                    No. Pagos Rechazados ACH               0
+
+     Valor Pagos Davivienda                                                  $ 802.123,00 Valor Pagos ACH                                      $ 0,00
+
+     Valor Rechazados Davivienda                                                   $ 0,00 Valor Rechazados ACH                                 $ 0,00
+
+     Valor Cobrado Proceso Davivienda                                          $ 1.842,68 Valor Cobrado Proceso ACH                            $ 0,00
+
+     Valor Cobro por Transacción Davivienda                                                 Valor Cobro por Transacción ACH                    $ 0,00
+
+     No. Pagos Tarjeta Prepago Maestro                 0                                    No. Pagos Daviplata                    0
+
+     No. Pagos Rechazados Tarjeta Prepago Maestro 0                                         No. Pagos Rechazados Daviplata         0
+
+     Valor Pagos Tarjeta Prepago Maestro                                           $ 0,00 Valor Pagos Daviplata                                $ 0,00
+
+     Valor Rechazados Tarjeta Prepago Maestro                                      $ 0,00 Valor Rechazados Daviplata                           $ 0,00
+
+     Valor Cobrado Proceso Tarjeta Prepago Maestro                                 $ 0,00 Valor Cobrado Proceso Daviplata                      $ 0,00
+
+     Valor Cobro Por Transacción Exitoso Tarjeta                                            Valor Cobro Por Transacción Exitoso
+                                                                                   $ 0,00                                                      $ 0,00
+     Prepago Maestro                                                                        Daviplata
+
+     Valor Reintegro Cobro por Rechazos Tarjeta                                             Valor Reintegro Cobro por Rechazos
+                                                                                   $ 0,00                                                      $ 0,00
+     Prepago Maestro                                                                        Daviplata
+
+                                                                                            No. Pagos Rechazados Depósitos
+     No. Pagos Depósitos Electrónicos                  0                                                                           0
+                                                                                            Electrónicos
+
+                                                                                            Valor Rechazados Depósitos
+     Valor Pagos Depósitos Electrónicos                                            $ 0,00                                                      $ 0,00
+                                                                                            Electrónicos
+
+                                                                                            Valor Cobrado Proceso Depósitos
+     Valor Cobro Transacción Depósitos Electrónicos                                $ 0,00                                                      $ 0,00
+                                                                                            Electrónicos
+
+     Valor Aplicado                                                          $ 802.123,00
+
+
+         Nit                                Tipo Producto o            No. Producto o                                                    Motivo
+                 Nombre Referencia                                                              Banco           Valor     Estado
+       Destino                              Servicio Destino          Servicio Destino                                                  Rechazo
+                                                                                                                         Pago
+     79964870    JOSE       0             Cuenta de Ahorros       004800391692               DAVIVIENDA $ 802.123,00
+                                                                                                                         Exitoso
+
+
+
+                                               © 2026 Davivienda. Todos los derechos reservados.
+                                                              Portal Empresarial
+
+
+
+
+https://portalempresas.davivienda.com/PortalEmpresarialFront/faces/pagos/imprimirPagoGenerico.jsp                                                       1/1
+​Bogotá, Mayo 30 de 2026​
+                                                      ​Cuenta de cobro N° 04​
+
+
+
+
+     ​ASOCIACIÓN EDUCATIVA Y CULTURAL AÑOS MARAVILLOSOS​
+                       ​NIT: 900.221.578-8​
+
+
+
+                                  ​DEBE A:​
+
+                          ​JOSE ARMANDO LEON​
+                              ​CC 79.964.870​
+
+
+
+
+​LA SUMA DE​:​         ​$ 802.123​
+​VALOR EN LETRAS:​ ​Ochocientos dos mil ciento veintitrés​​pesos​​M/CTE.​
+
+
+​CONCEPTO:​​Lo siguiente se realiza a todo costo:​
+
+
+   ​●​ ​Suspensión y ajuste de sifón en área hidráulica.​
+   ​●​ ​Reparación de media caña en sistema de desagüe.​
+   ​●​ ​Corte y adecuación de punta de tubería para corrección de flujo.​
+
+
+​UNIDAD:​​CDI Semillas del Futuro​
+
+
+
+
+​JOSE ARMANDO LEON​
+ ​CC 79.964.870​
+​INFORME FOTOGRAFICO​
+

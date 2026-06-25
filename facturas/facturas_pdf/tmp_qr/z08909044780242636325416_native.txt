@@ -1,0 +1,62 @@
+                        COOPERATIVA COLANTA                                                                          Factura Electrónica de Venta 4161-4327378
+
+                        NIT 890904478-6                                                                   Prefijo                 4161            No. de Factura                 4327378
+
+                        Calle 74 No 64A - 51 Medellin-Colombia
+                        Representación Gráfica Factura Electrónica de Venta                               SOMOS GRANDES CONTRIBUYENTES - REGIMEN TRIBUTARIO ESPECIAL -
+                                                                                                          RESPONSABLES DE IVA - SOMOS RETENEDORES POR IVA, NO PRACTICAR
+                        Servicio al cliente : 01 8000 94 41 41 www.colanta.com                            RETENCIÓN EN LA FUENTE SEGÚN PAR.1 ART.19-4 E.T.
+Fecha Validación DIAN: 22/04/2026 12:03:19 a.m.                                                                                                             Tipo Operación
+Resolución DIAN No 18764092671994 del 2025-05-02 al 2026-11-02, consecutivo del 4161 3311361 al 6000000. Vigencia 18 meses                        520-Factura de venta desde remisión
+CUFE: d7c7d7b8cda8649adfa97715418d6ac5d92f1406930801231af265e7a5d1857fcd42be8121773049acd96aff4fdbf1f3
+
+Información Cliente                                                                           Entregado A                                                                                            Fecha
+Código                                            Identificación                              Nombres y apellidos                                                                                    Expedición
+900221578 - 002                                   900221578                                   CDI PORVENIR                                                                                                    2026-04-22 00:00:00
+Nombres y apellidos                                                                           Dirección Entrega                                                                                      Vencimiento
+ASOCIACION EDUCATIVA Y CULTURAL AÑOS MARAVILLOSOS                                             CL 57 A SUR 96 05 / Bogotá, D.C. / Bogotá
+Teléfono                Dirección                                                             Teléfono                                               Elaborado por                                   Despacho
+0                       CL 57 A SUR 96 05                                                     0                                                      beatrizrv                                                        2026-04-22
+                                                                                                M/C/D        Impuesto Saludable          Precio Unitario sin IVA
+   No         Cod.                            Descripción                            Cant                                                                        IVA (%)     Total Descuento              Total Iva           Valor Total($)
+
+
+
+
+    1       0532        LECHE POLVO ENTERA COLANTA X900G                                 80          01                           0                 30.240             0                         0                       0         2.419.200
+
+
+
+
+Observaciones                                                                                                                                     Tarifas                               Subtotal                                   2.419.200
+Ruta: FBO4        Peso: 74.88 Unidades: 80.00                                                                                                     IVA 19%                          0 Descuentos                                                0
+C182_416416_A1598-1641                                                                                                                            IVA 5 %                          0 Total Bruto Factura                           2.419.200
+Bultos: 0 Cajas: 0 Peso Bruto: 0.00 Peso Neto: 0.00                                                                                                                                     IVA                                                    0
+Vendedor: VELANDIA RODRIGUEZ GISELL YELITZA                        - COMERCIALIZADORA SUR BOGOTA                                                                                   0 INC                                                       0
+                                                                                                                                                                                        Bolsas                                                 0
+                                                                                                                                                                                        ICL                                                    0
+                                                                                                                                                  Medio de pago                         IBUA - IS$                                             0
+                                                                                                                                                  Acuerdo mutuo                         ICUI - IS%                                             0
+                                                                                                                                                  Condición de Pago                     Otros impuestos                                        0
+                                                                                                                                                  Contado                               Total impuestos (=)                                    0
+                                                                                                                                                  Doc. Referencia                       Ajuste al peso                                         0
+                                                                                                                                                  PA1598-1641                           Valor total COP                            2.419.200
+
+                                                                                                                                                                                        ANTICIPOS
+                                                                                                                                                                                        Anticipo                                               0
+
+ESTA FACTURA DE VENTA DEVENGARA UN INTERES DE MORA IGUAL A LA TASA MAXIMA LEGAL VIGENTE A PARTIR DE LA FECHA DE VENCIMIENTO. NOTA: SE HACE CONSTAR QUE LA FIRMA DE LA PERSONA DISTINTA DEL
+COMPRADOR, SE ENTIENDE COMO AUTORIZACIÓN EXPRESA DE ESTE PARA QUE LO HAGA COMO SU DEPENDIENTE LABORAL, ACEPTANDO QUE LOS PRODUCTOS Y/O SERVICIOS HAN SIDO RECIBIDOS EN FORMA REAL Y
+MATERIAL.
+
+IMPRESOR DE LA FACTURA COOPERATIVA COLANTA NIT: 890.904.478-6 ( Proveedor tecnológico Software: Bythewave-Invoice NIT: 900665411 | SISTEMAS DE INFORMACIÓN EMPRESARIAL S.A NIT:980319193 )
+
+
+
+
+                                                                                                                                                                           VALOR A PAGAR
+                                                                                                                                  Factura Electrónica de Venta
+
+                                                                                                                                         4161-4327378
+         Página 1 de 1                                                                                                                                                                                            $2.419.200
+

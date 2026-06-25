@@ -1,0 +1,119 @@
+                                                                        Factura Electrónica de Venta                                    LN - 185
+                                                                        Representación Gráfica
+                                                                        Autorización Numeración de Facturación Electrónica
+                                                                        No. 18764090406699 de 12/03/2025 - 12/03/2027 autoriza LN - 1 a LN - 200
+
+                                                                        Tipo de Operación                                  Estandar
+                                                                        Fecha de Generación                       27/04/2026 13:29
+                                                                        Fecha de Vencimiento                      27/04/2026 13:29
+Actividad Económica Principal 4761                                      Fecha de Validación                       27/04/2026 13:29
+No somos Gran Contribuyente                                             Forma de Pago                                      Contado
+No somos Agente Retenedor del Impuesto sobre las Ventas - IVA           Medio de Pago                         Consignación bancaria
+No somos Autorretenedor del Impuesto sobre la Renta y Complementarios   Moneda                                                 COP
+
+
+
+
+                      DATOS DEL EMISOR                                                               DATOS DEL CLIENTE
+ Razón Social                  LADN PAPER CLEAN SAS                                Razón Social               ASOCIACION EDUCATIVA Y CULTURAL
+                                                                                                              AÑOS MARAVILLOSOS
+ Nombre Comercial                                                                  Nombre Comercial           AECAM
+ NIT                           901908502                                           NIT                        900221578
+ Obligación                    IVA                                                 Obligación                 NO APLICA
+ Email                         LADNPAPERCLEANSAS@GMAIL.COM                         Email                      facturacionaecam@gmail.com
+ Teléfono                      3184278444                                          Teléfono                   6016415698
+                               CL 32 A NO. 36 A 09, BOGOTA, D.C.,
+ Dirección Fiscal                                                                  Dirección
+                               (BOGOTA, CO)
+                                                                                   Ciudad, Depart.
+
+
+
+ No   REF           DESCRIPCIÓN                                     CANT U/M                   PRECIO         IMP            SUBTOTAL              TOTAL ITEM
+ 1    LADN442CUA CUADERNO COSIDO 100 HOJAS X 12                         10    PA               $25,000.00   IVA 19%,           $250,000.00           $297,500.00
+      -PP                                                                                                    INC 0%
+ 2    LADN467PAP- PAPEL CRAFT 60 6 R X 25                                3    PA               $26,400.00   IVA 19%,             $79,200.00           $94,248.00
+      PP                                                                                                     INC 0%
+ 3    LADN425CAR- CARTULINA BRISTOL SURTIDA PLIEGO X                     2    PA               $28,050.00   IVA 19%,             $56,100.00           $66,759.00
+      PP          10                                                                                         INC 0%
+ 4    LADN411BLO- BLOCK IRIS OFICIO X 25                                 4    PA                $5,010.00   IVA 19%,             $20,040.00           $23,848.00
+      PP                                                                                                     INC 0%
+ 5    LADN410BLO- BLOCK IRIS CARTA X 25                                  3    94                $3,850.00   IVA 19%,             $11,550.00           $13,745.00
+      PP                                                                                                     INC 0%
+ 6    LADN431CIN- CINTA DE ENMASCARAR 24X20                              4    94                $4,150.00   IVA 19%,             $16,600.00           $19,754.00
+      PP                                                                                                     INC 0%
+ 7    LADN433CIN- CINTA TRANSPARENTE 48X100                              2    94               $22,900.00   IVA 19%,             $45,800.00           $54,502.00
+      PP                                                                                                     INC 0%
+ 8    LADN470PAP- PAPEL SILUETA OCTAVOS X 10                             4    PA                $8,300.00   IVA 19%,             $33,200.00           $39,508.00
+      PP                                                                                                     INC 0%
+ 9    LADN469PAP- PAPEL SEDA SURTIDO X 10                                4    PA                $6,405.00   IVA 19%,             $25,620.00           $30,488.00
+      PP                                                                                                     INC 0%
+ 10   LADN511PAP- PAPEL CREPE MULTICOLOR X 10                            6    PA               $10,236.00   IVA 19%,             $61,416.00           $73,085.00
+      PP                                                                                                     INC 0%
+ 11   LADN536LIM- LIMPIAPIPAS X 100 UND                                  2    EA               $17,200.00    IVA 19%             $34,400.00           $40,936.00
+      PP
+
+
+
+
+             CUFE: e4b0dbd906427d01ee360ae6e7a3f118a6d20234d0a0354c6b26c308653d677879a7b6de8489e68523af8fbee12709e2
+
+                                   Software DATAICO fabricado por Proveedor Tecnológico DATAICO SAS 901223648
+                                                                                                                                        PÁGINA 1 / 2
+                                                                           Factura Electrónica de Venta                                    LN - 185
+                                                                           Representación Gráfica
+                                                                           Autorización Numeración de Facturación Electrónica
+                                                                           No. 18764090406699 de 12/03/2025 - 12/03/2027 autoriza LN - 1 a LN - 200
+
+                                                                           Tipo de Operación                                  Estandar
+                                                                           Fecha de Generación                       27/04/2026 13:29
+                                                                           Fecha de Vencimiento                      27/04/2026 13:29
+Actividad Económica Principal 4761                                         Fecha de Validación                       27/04/2026 13:29
+No somos Gran Contribuyente                                                Forma de Pago                                      Contado
+No somos Agente Retenedor del Impuesto sobre las Ventas - IVA              Medio de Pago                         Consignación bancaria
+No somos Autorretenedor del Impuesto sobre la Renta y Complementarios      Moneda                                                 COP
+
+
+
+
+ 12   LADN520NYL- NYLON PARA PESCAR GRUESO X 100 MM                        3     EA              $10,500.00     IVA 19%             $31,500.00           $37,485.00
+      PP
+
+ 13   LADN460LAP- LAPIZ JUMBO NEGRO X 12                                   3     94              $23,520.00    IVA 19%,             $70,560.00           $83,966.00
+      PP                                                                                                        INC 0%
+ 14   LADN463MAR MARCADOR PERMANENTE SURTIDO UND                          14     94               $2,000.00    IVA 19%,             $28,000.00           $33,320.00
+      -PP                                                                                                       INC 0%
+ 15   LADN414BO         BOMBA R12 SURTIDAS X 50                            3     PA              $16,310.00    IVA 19%,             $48,930.00           $58,227.00
+      M-PP                                                                                                      INC 0%
+ 16   LADN492RES- RESMA OFICIO                                             2     94              $23,000.00    IVA 19%,             $46,000.00           $54,740.00
+      PP                                                                                                        INC 0%
+ 17   LADN515CIN- CINTA ADHESIVA DOBLE FAZ 18X10                           2     94              $16,900.00     IVA 19%             $33,800.00           $40,222.00
+      PP
+
+ 18   LADN535CAR- CARTON DE OJOS MOVIBLES                                  1     EA               $6,000.00     IVA 19%              $6,000.00            $7,140.00
+      PP
+
+ 18
+                                                                                         Subtotal                                                     $898,716.00
+                                                                                         IVA 19%                                                      $170,756.00
+                                                                                          RETE FUENTE                                                 -$22,468.00
+                                                                                          RETE ICA                                                     -$9,922.00
+
+
+                                                                                         Total a Pagar                                      $1,037,082.00
+FACTURA DE VENTA PAPELERIA PORVENIR CDI-ABRIL
+ Unidades de medida: 94 = unidad, EA = cada, PA = paquete
+
+
+
+
+                                                 FIRMA EMISOR                                          FIRMA CLIENTE
+
+
+
+
+                CUFE: e4b0dbd906427d01ee360ae6e7a3f118a6d20234d0a0354c6b26c308653d677879a7b6de8489e68523af8fbee12709e2
+
+                                          Software DATAICO fabricado por Proveedor Tecnológico DATAICO SAS 901223648
+                                                                                                                                           PÁGINA 2 / 2
+
